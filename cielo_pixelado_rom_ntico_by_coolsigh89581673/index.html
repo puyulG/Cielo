@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
+  <title>Cielo Pixelado Romántico</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "chroma-js": "https://esm.sh/chroma-js@2.4.2"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- UI overlay minimal: music toggle, ViVi trigger and silhouette toggle -->
+  <div id="ui">
+    <button id="musicToggle" class="pixel-btn" title="Pausa / Reanuda música">♫</button>
+    <button id="viviBtn" class="pixel-btn" title="Mostrar animación ViVi">ViVi</button>
+    <button id="silhouetteToggle" class="pixel-btn" title="Mostrar/Ocultar silueta">❤</button>
+  </div>
+
+  <!-- Intro splash that appears before animation starts -->
+  <div id="splash">
+    <div id="splashPanel">
+      <div id="splashText">
+        Es imposible describir lo especial que eres, pero para que entiendas, esta es una pequeña muestra de los que la gente siente cuando te ve
+      </div>
+      <button id="startBtn" class="pixel-btn large">tu</button>
+      <div id="credit">para vivi de paul</div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
